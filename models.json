@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "updated": "2026-12-24",
+  "_help": "Talk Practice reads this file at start-up. Lists are best first; if a model is gone, the app tries the next one. Prices are USD per 1M tokens (for the usage meter).",
+  "openai": {
+    "standard": ["gpt-realtime-2.1-mini", "gpt-realtime-mini"],
+    "premium": ["gpt-realtime-2.1", "gpt-realtime"]
+  },
+  "gemini": {
+    "live": ["gemini-3.8-live", "gemini-3.1-flash-live-preview"]
+  },
+  "text": {
+    "gemini": ["gemini-3.5-flash-lite"]
+  },
+  "prices": {
+    "gpt-realtime-2.1-mini": { "inText": 0.60, "cachedText": 0.06, "inAudio": 10.00, "cachedAudio": 0.30, "outText": 2.40, "outAudio": 20.00 },
+    "gpt-realtime-2.1": { "inText": 4.00, "cachedText": 0.40, "inAudio": 32.00, "cachedAudio": 0.40, "outText": 24.00, "outAudio": 64.00 },
+    "gemini-3.8-live": { "inText": 0.75, "inAudio": 3.00, "inImage": 1.00, "outText": 4.50, "outAudio": 12.00 },
+    "gemini-3.5-flash-lite": { "inText": 0.30, "inAudio": 0.30, "outText": 2.50 }
+  },
+  "notice": null
+}
