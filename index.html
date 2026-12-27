@@ -16,7 +16,7 @@ ul{padding-left:1.3em}hr{border:0;border-top:2px solid #e3e7ef;margin:48px 0}
 <ul>
 <li>We do not run servers that receive your voice or conversations.</li>
 <li>Your voice and conversation text are sent directly from your phone to the AI service you choose — Google (Gemini) or OpenAI (ChatGPT) — using your own API key, and only after you agree in the app.</li>
-<li>Your API key, settings and learning records stay on your phone.</li>
+<li>Your settings and learning records stay on your phone. Your API key is kept on your phone and in your own encrypted backup (see below).</li>
 <li>We receive data only when you choose to send a problem report.</li>
 </ul>
 
@@ -32,7 +32,7 @@ ul{padding-left:1.3em}hr{border:0;border-top:2px solid #e3e7ef;margin:48px 0}
 
 <h2>Data stored on your device</h2>
 <ul>
-<li><b>API key</b> — stored only on your device (iOS Keychain / Android app storage). It is sent only to the company it belongs to, to authenticate your requests.</li>
+<li><b>API key</b> — stored on your device (iOS Keychain / Android app storage) and, so that you don't have to enter it again on a new phone or after reinstalling, in your own end-to-end encrypted backup: iCloud Keychain on iPhone, or Google Block Store on Android (backed up to your Google account only when end-to-end encryption is available; otherwise kept for transfer to a new phone). We cannot read it. It is sent only to the company it belongs to, to authenticate your requests.</li>
 <li><b>Settings and learning records</b> — languages, levels, recaps, flashcards and course progress stay on your device. You can delete learning records in Settings → Clear learning records.</li>
 <li><b>3D model</b> — if you load your own VRM model, it stays on your device.</li>
 <li><b>AI usage meter</b> — token counts and estimated costs are calculated and kept on your device only.</li>
@@ -70,7 +70,7 @@ ul{padding-left:1.3em}hr{border:0;border-top:2px solid #e3e7ef;margin:48px 0}
 <ul>
 <li>開発者は、利用者の音声や会話を受け取るサーバーを運用していません。</li>
 <li>音声と会話の文字は、利用者がアプリ内で同意した後にだけ、利用者自身のAPIキーを使って、選んだAIサービス（Google の Gemini または OpenAI の ChatGPT）へ端末から直接送信されます。</li>
-<li>APIキー・設定・学習記録は端末内にのみ保存されます。</li>
+<li>設定と学習記録は端末内にのみ保存されます。APIキーは端末内と、利用者自身の暗号化されたバックアップに保存されます（下記参照）。</li>
 <li>開発者がデータを受け取るのは、利用者が問題報告を送った場合だけです。</li>
 </ul>
 
@@ -86,7 +86,7 @@ ul{padding-left:1.3em}hr{border:0;border-top:2px solid #e3e7ef;margin:48px 0}
 
 <h2>端末内に保存するデータ</h2>
 <ul>
-<li><b>APIキー</b>：端末内（iOS のキーチェーン／Android のアプリ領域）にのみ保存し、そのキーの発行元にだけ認証のために送信します。</li>
+<li><b>APIキー</b>：端末内（iOS のキーチェーン／Android のアプリ領域）に保存します。また、機種変更や再インストールのときに入力し直さなくて済むよう、利用者自身のエンドツーエンド暗号化されたバックアップ（iPhone は iCloud キーチェーン、Android は Google Block Store。Google アカウントへのバックアップはエンドツーエンド暗号化が使える場合のみで、それ以外は新しい端末への引き継ぎ用）にも保存します。開発者が読むことはできません。キーは、その発行元にだけ認証のために送信します。</li>
 <li><b>設定と学習記録</b>：言語、レベル、振り返り、単語カード、コースの進み具合は端末内に保存されます。設定の「学習記録を消去」で削除できます。</li>
 <li><b>3Dモデル</b>：利用者が自分の VRM モデルを読み込んだ場合、そのモデルは端末内にのみ保存されます。</li>
 <li><b>AIの利用量メーター</b>：トークン数と料金の目安は、端末内でのみ計算・保存します。</li>
